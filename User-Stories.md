@@ -19,3 +19,5 @@ Written by: Arvis Peralta
 * As a vendor, I want to receive exposure in the competition's location and website, so that I can make a profit from these competitions.
 
 * As an admin, I want to be able to review competition organizer applications, so that I can determine how fit an organizer is, and regulate who can profit from the site.
+
+-------------------------------------------------------------------------------------------------------------------------
