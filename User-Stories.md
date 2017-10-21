@@ -20,8 +20,7 @@ Arvis Peralta
 
 * As an admin, I want to be able to review competition organizer applications, so that I can determine how fit an organizer is, and regulate who can profit from the site.
 
--------------------------------------------------------------------------------------------------------------------------
-
+-----------------------------------------------------------------------------------------------------------
 Lenny Gonzalez
 
 1. As a regional delegate of the World Cube Association (WCA) I want to be able to see a
