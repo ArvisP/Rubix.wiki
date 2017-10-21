@@ -1,4 +1,4 @@
-Written by: Arvis Peralta
+Arvis Peralta
 
 * As a competitor, I want to be notified about competitions in my area, so that I can attend or register to competitions in time.
 
