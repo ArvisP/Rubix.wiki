@@ -13,3 +13,16 @@ Justin is a 19 year old college student that competes in Rubik’s Cube competit
 Justin has struggled with keeping up with delays and rescheduled events during competitions, and believes they are caused by miscommunication. When a competitor, volunteer, or staff are called up, or are expected to show up based on a schedule, they may not arrive. Justin wants to make sure that these people are regularly notified when their presence is needed so he can move the competition forward.
 
 Justin creates groups of competitors to compete in different times depending on how fast each competitor is. He would like to save time by having this completed automatically. Sometimes competitors do not attend which will force him to restructure each group.
+
+Persona: Benjamin Rosenberg
+============================
+.. image:: https://i.imgur.com/Xtvgwzy.jpg
+
+My name is Benjamin Rosenberg, I'm 16 years old and I'm a student at The Phillips Exeter Academy. I work at the local gap store, where I make 10.50 an hour. I live in Exeter, New Hampshire with my parents. I enjoy:
+    - robotics
+    - programming
+    - video games
+    - cubing
+    - biking
+
+My day starts at 7 am, when I wake up and get ready for school. A 15 minute bike ride to school, where my first class starts at 8 am. I get out at 2:15 am and takes me 20 minutes to ride to the mall, where my shift starts at 3 pm. The small break I have before my shift starts, I like to time myself for solving my rubix cube. My time's have gotten better, but there are very few competition's in my area. When they are in my area, getting to them is a challenge, because Exeter is a small town and the competitions are either held in Concord, New Hampshire or Boston, Massachusetts. My parents can't always take me so I can't participate and there aren't streams for these competitions so I don't really know what they are like. I have several friends that have also really engaged in the rubik's hobby, but there is very little out there and it would be great if there were more.
