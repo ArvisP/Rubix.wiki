@@ -31,6 +31,9 @@ My day starts at 7 am, when I wake up and get ready for school. A 15 minute bike
 Persona: Alex Corbin
 ============================
 .. image:: http://www.smh.com.au/content/dam/images/g/j/i/8/o/d/image.related.articleLeadwide.620x349.gj50m9.png/1442020121880.jpg
+   :height: 200
+   :align: left
+
 
 Alex Corbin
 -----------
