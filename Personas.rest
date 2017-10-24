@@ -5,6 +5,9 @@ Persona - Justin
    :height: 100
    :align: left
 
+Justin
+------
+
 Justin is a 19 year old college student that competes in Rubik’s Cube competitions in his free time. He has competed in 57 competitions over the course of 7 years, and has placed 1st 25 times in various events. He is currently sponsered by *TheCubicle*, a speedcube vendor, and is paid to promote their products and compete. He has also hosted 3 official *World Cube Association* competitions in New Jersey.
 
 Justin has struggled with keeping up with delays and rescheduled events during competitions, and believes they are caused by miscommunication. When a competitor, volunteer, or staff are called up, or are expected to show up based on a schedule, they may not arrive. Justin wants to make sure that these people are regularly notified when their presence is needed so he can move the competition forward.
