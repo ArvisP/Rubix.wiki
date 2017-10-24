@@ -68,3 +68,15 @@ As an avid Rubik's cube competitor, I'd like to be constantly updated on time-sc
 I'd like precise and quick information regarding Rubik’s competition occurring in my area. A site that is easy to navigate.
 
 The main thing that attracted me to be a Rubik's cube competitor, was the community of people involved, as well as the love for solving puzzles. Solving it helps with your cognitive skills, and hand eye coordination.
+
+
+
+Persona: James Li
+=================
+.. image:: http://hechingerreport.org/wp-content/uploads/2016/02/2015-10-09_HCF_HR-tinamahina-116-800x0-c-default.jpg
+
+James Li is a 22 year-old newcomer to the Rubik’s cube world. He is currently attending The New Grand University as a junior in the engineering program. It is there where he was introduced by his friends to Rubik’s cube. He finds solving the cube to be very interesting and realize that he is really good at solving it quickly. He recently decided to participate in the nearest Rubik’s Cube competition around his area.
+
+Unfortunately, even though he lives in a big city and really motivated to participate in a competition, he found it really hard to find the nearest competition place. After exhaustive search online,  he could not find a venue nearby at all. 
+
+Realizing that there is no competition venue around his city, James contacted his friends and friends of friends whether they want to hold a competition in the city. Unfortunately, he does not realize that there are certain rules and regulations that he need to follow in order to do so.
